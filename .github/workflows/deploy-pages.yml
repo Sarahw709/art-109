@@ -1,3 +1,6 @@
+# The personal site for sjwheeler.xyz lives in Sarahw709/Sarahw709.github.io.
+# This workflow only publishes the Art 109 demos. The custom domain is still
+# attached in this repo's Pages settings until it is removed there.
 # Deploy docs folder to GitHub Pages (ensures subfolders like 05-css-portfolio-grid work)
 # Runs AFTER Sync Portfolio to Docs so the live site always gets the latest Tutorials → docs content.
 name: Deploy to GitHub Pages
